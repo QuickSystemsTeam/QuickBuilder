@@ -1,0 +1,64 @@
+site_name: QuickBuilder Documentation
+site_url: https://quicksystemsteam.github.io/QuickBuilder/
+site_author: Quick Systems
+site_description: "Base building for Unreal Engine: grid placement, moving, upgrading, walls, a build camera and a build UI you restyle."
+copyright: 'Copyright &copy; 2027 Quick Systems &middot; <a href="mailto:quicksystemssupport@gmail.com">quicksystemssupport@gmail.com</a>'
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.footer
+    - navigation.top
+    - toc.follow
+    - search.highlight
+    - content.code.copy
+  palette:
+    - scheme: default
+      primary: deep orange
+      accent: amber
+      toggle: {icon: material/brightness-7, name: Dark mode}
+    - scheme: slate
+      primary: deep orange
+      accent: amber
+      toggle: {icon: material/brightness-4, name: Light mode}
+markdown_extensions:
+  - tables
+  - toc: {permalink: true}
+  - admonition
+  - attr_list
+  - pymdownx.superfences
+validation:
+  omitted_files: warn
+  absolute_links: warn
+  unrecognized_links: warn
+  anchors: warn
+nav:
+  - "Home": index.md
+  - "Tutorial": tutorial.md
+  - "User Guide":
+      - "The Base": guide/the-base.md
+      - "Buildings": guide/buildings.md
+      - "Catalogs": guide/catalogs.md
+      - "Building in play": guide/building-in-play.md
+      - "The build camera": guide/the-build-camera.md
+      - "Rules: your game's decisions": guide/rules-your-games-decisions.md
+      - "Restyling the build UI": guide/restyling-the-build-ui.md
+      - "Events": guide/events.md
+      - "Touch and phones *(full version)*": guide/touch-and-phones-full-version.md
+  - "Blueprint hooks": hooks.md
+  - "Reference":
+      - "QuickBuilder Base": reference/base.md
+      - "QuickBuilder Building": reference/building.md
+      - "Catalog and Build Limits": reference/catalog-and-build-limits.md
+      - "QuickBuilder Player": reference/player.md
+      - "QuickBuilder Rules": reference/rules.md
+      - "QuickBuilder Building Actor": reference/building-actor.md
+      - "QuickBuilder Camera Profile": reference/camera-profile.md
+      - "QuickBuilder Feel": reference/feel.md
+      - "QuickBuilder UI Style": reference/ui-style.md
+      - "Layouts": reference/layouts.md
+      - "QuickBuilder Editor Library": reference/editor-library.md
+  - "FAQ and limits": faq.md
+  - "Performance": performance.md
+  - "Changelog": changelog.md
+  - "Credits": credits.md
